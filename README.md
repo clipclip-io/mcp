@@ -1,0 +1,118 @@
+<img src="https://clipclip.io/mcp-icon.png" width="88" alt="ClipClip">
+
+# ClipClip MCP
+
+Market your Roblox game from Claude, ChatGPT, Cursor, VS Code or Codex: your game's numbers and what to fix, your Roblox ads, and clips, thumbnails, icons and a page video made from your real gameplay.
+
+- **Address:** `https://mcp.clipclip.io` (remote, Streamable HTTP)
+- **Log-in:** OAuth with your ClipClip account. No API key, no Roblox Studio.
+- **Price:** free to connect on every plan. Some features need a paid plan, and anything that spends asks you first.
+- **Official MCP Registry:** `io.clipclip/mcp`
+- **Guide:** [clipclip.io/mcp](https://clipclip.io/mcp)
+
+ClipClip hosts the server; this repository holds its documentation.
+
+## Connect it
+
+| App | How |
+|---|---|
+| **Claude** (web, desktop, phone) | [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=ClipClip&connectorUrl=https%3A%2F%2Fmcp.clipclip.io), press Continue, then Confirm and add. |
+| **ChatGPT** (web, paid plans) | On chatgpt.com, open Settings, then Plugins. Add a custom plugin named ClipClip with `https://mcp.clipclip.io` as its address. It then works in ChatGPT on your phone too. |
+| **Claude Code** | `claude mcp add --transport http clipclip https://mcp.clipclip.io`, then type `/mcp`, pick clipclip and log in. |
+| **Cursor** (Grok Build) | In Settings, MCP, add `https://mcp.clipclip.io`, then press Login beside clipclip. |
+| **VS Code** (with Copilot) | Add the server below to `.vscode/mcp.json`, then allow it to log in when VS Code asks. |
+| **Codex** | `codex mcp add clipclip --url https://mcp.clipclip.io` |
+
+Then log in to ClipClip and press Allow.
+
+Any other app that connects to a remote MCP server with a log-in works too:
+
+```json
+{
+  "mcpServers": {
+    "clipclip": {
+      "url": "https://mcp.clipclip.io"
+    }
+  }
+}
+```
+
+VS Code's `.vscode/mcp.json`:
+
+```json
+{
+  "servers": {
+    "clipclip": {
+      "type": "http",
+      "url": "https://mcp.clipclip.io"
+    }
+  }
+}
+```
+
+## What you can ask
+
+- "How's my Roblox game doing, and what should I fix first?"
+- "How much does this Roblox game earn a month?" (any game's link)
+- "How are my ads doing?", "Pause my ads.", "Turn them back on at $100 a month."
+- "Make 3 TikToks from my last recording."
+- "Show me the thumbnails Snip made for my game."
+- "Write a better name and description for my game."
+
+Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and tests your Roblox ads within the monthly limit you set.
+
+## Tools (25)
+
+**Read** (free, nothing changes):
+
+| Tool | What it does |
+|---|---|
+| `get_status` | Your account and every game's checklist, with the link that fixes each missing piece. Start here. |
+| `get_game` | One game in depth: its Roblox page, recordings, clips, thumbnails, icons and page videos. |
+| `get_numbers` | Your game's Roblox analytics against the period before: players a day, play from Home, players back the next day, playtime, Robux per player. |
+| `estimate_revenue` | What any Roblox game earns a month, estimated from Roblox's public numbers. |
+| `find_guides` | ClipClip's free guides for Roblox developers, closest to your question first. |
+| `get_price` | What a make would cost in credits, before anything is spent. |
+| `get_job` | Where a make is: waiting, Snip's step now, failed (credits back) or ready. |
+| `show_made` | Shows what Snip made in a window in the chat (Claude, ChatGPT, VS Code), to watch, download and post. |
+| `get_ads` | Your Roblox ads run by Snip: on or paused, the monthly limit, this month's spend and new players, the thumbnail test. |
+| `get_posting` | Your clips' posts: what's planned, what went out (with views) and what failed. |
+
+**Make** (credits, only after your yes to the price):
+
+| Tool | What it does |
+|---|---|
+| `make_clips` | TikTok, Reels and Shorts clips from your game's real gameplay. |
+| `make_thumbnails` | Thumbnails for your game's Roblox page, planned from what wins clicks in its genre, or from your own idea. |
+| `make_icons` | One to three icons for your game, with Snip's pick. |
+| `make_page_video` | The video Roblox plays on your game's page and Home tile, checked against Roblox's rules. |
+| `translate_clips` | A round of clips again in Spanish, Portuguese, French or German. |
+| `change_made` | Another variation or an edit of a thumbnail, icon or page video. |
+| `draft_name_and_description` | New names and descriptions for your game. Nothing changes on Roblox until you publish one. |
+
+**Act** (after your yes when it spends or goes public):
+
+| Tool | What it does |
+|---|---|
+| `publish_name_and_description` | Puts the name and description you approved on your game's Roblox page. |
+| `put_icon_on_roblox` | Sets an icon you approved as your game's icon on Roblox. |
+| `run_ads` | Turns your Roblox ads back on, or changes their monthly limit, after your yes to the exact amount. Roblox charges you directly, and an email confirms it. |
+| `pause_ads` | Pauses your Roblox ads at once. No yes needed: it only stops spending. |
+| `post_clip` | Plans a clip on YouTube Shorts, or posts it now. TikTok and Instagram Reels are waiting on their approval. |
+| `remove_post` | Takes a planned post off the timeline. |
+| `set_auto_posting` | Turns on or off Snip filling your posting timeline with new clips. |
+| `set_autopilot` | Snip makes, checks and schedules clips by itself within a monthly budget you agree to. |
+
+## Safety
+
+- Anything that spends credits or money, or goes public, needs your yes in the chat to its exact price or amount first.
+- Plans and credit packs are bought on ClipClip's own site, never in the chat.
+- ClipClip reaches Roblox only through Roblox's official ways in (Open Cloud and OAuth), with your permission.
+
+## Privacy and support
+
+- Privacy policy: [clipclip.io/privacy](https://clipclip.io/privacy)
+- Terms: [clipclip.io/terms](https://clipclip.io/terms)
+- Support: support@clipclip.io
+
+ClipClip isn't affiliated with Roblox Corporation. Roblox, Claude, ChatGPT, Cursor, VS Code and Codex are trademarks of their owners, who don't endorse ClipClip.

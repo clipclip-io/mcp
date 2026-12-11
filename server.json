@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.clipclip/mcp",
+  "title": "ClipClip",
+  "description": "Roblox game marketing from Claude or ChatGPT: ads, thumbnails, clips. Not affiliated with Roblox.",
+  "version": "1.0.0",
+  "websiteUrl": "https://clipclip.io/mcp",
+  "icons": [
+    {
+      "src": "https://clipclip.io/mcp-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.clipclip.io"
+    }
+  ]
+}
