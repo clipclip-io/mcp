@@ -5,6 +5,7 @@
 Market your Roblox game from Claude, ChatGPT, Cursor, VS Code or Codex: your game's numbers and what to fix, your Roblox ads, and clips, thumbnails, icons and a page video made from your real gameplay.
 
 - **Address:** `https://mcp.clipclip.io` (remote, Streamable HTTP)
+- **For Claude's directory:** `https://mcp.clipclip.io/claude`, the same account and log-in, with every tool below except `make_thumbnails`, `make_icons` and `change_made` (thumbnails and icons are made in ClipClip's app; `show_made` still shows them in the chat).
 - **Log-in:** OAuth with your ClipClip account. No API key, no Roblox Studio.
 - **Price:** free to connect on every plan. Some features need a paid plan, and anything that spends asks you first.
 - **Official MCP Registry:** `io.clipclip/mcp`
