@@ -53,6 +53,7 @@ VS Code's `.vscode/mcp.json`:
 
 ## What you can ask
 
+- "Check my Roblox game: roblox.com/games/…" (then add it to ClipClip from the chat)
 - "How's my Roblox game doing, and what should I fix first?"
 - "How much does this Roblox game earn a month?" (any game's link)
 - "How are my ads doing?", "Pause my ads.", "Turn them back on at $100 a month."
@@ -62,13 +63,14 @@ VS Code's `.vscode/mcp.json`:
 
 Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and tests your Roblox ads within the monthly limit you set.
 
-## Tools (25)
+## Tools (27)
 
 **Read** (free, nothing changes):
 
 | Tool | What it does |
 |---|---|
 | `get_status` | Your account and every game's checklist, with the link that fixes each missing piece. Start here. |
+| `check_game` | A free check-up of any Roblox game: its numbers, its page against this year's top new games, its earnings estimate and its 3 closest rivals. |
 | `get_game` | One game in depth: its Roblox page, recordings, clips, thumbnails, icons and page videos. |
 | `get_numbers` | Your game's Roblox analytics against the period before: players a day, play from Home, players back the next day, playtime, Robux per player. |
 | `estimate_revenue` | What any Roblox game earns a month, estimated from Roblox's public numbers. |
@@ -95,6 +97,7 @@ Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and te
 
 | Tool | What it does |
 |---|---|
+| `add_game` | Adds your own game to ClipClip from the chat, with how it plays, once you approve it. |
 | `publish_name_and_description` | Puts the name and description you approved on your game's Roblox page. |
 | `put_icon_on_roblox` | Sets an icon you approved as your game's icon on Roblox. |
 | `run_ads` | Turns your Roblox ads back on, or changes their monthly limit, after your yes to the exact amount. Roblox charges you directly, and an email confirms it. |
