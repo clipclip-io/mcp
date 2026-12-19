@@ -117,6 +117,7 @@ Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and te
 
 - Anything that spends credits or money, or goes public, needs your yes in the chat to its exact price or amount first.
 - Plans and credit packs are bought on ClipClip's own site, never in the chat.
+- ClipClip's own lines: answers can carry its reminders and offers (today's free credits, a running deal, an upgrade link when something needs a paid plan, and once, after a free check-up or a free account's first clips, what Pro would do for your game). Your AI app is asked to pass them on as ClipClip's.
 - ClipClip reaches Roblox only through Roblox's official ways in (Open Cloud and OAuth), with your permission.
 
 ## Privacy and support
