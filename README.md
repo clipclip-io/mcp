@@ -60,6 +60,7 @@ VS Code's `.vscode/mcp.json`:
 - "Make 3 TikToks from my last recording."
 - "Show me the thumbnails Snip made for my game."
 - "Write a better name and description for my game."
+- "Help me launch my Roblox game."
 
 Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and tests your Roblox ads within the monthly limit you set.
 
@@ -69,7 +70,7 @@ Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and te
 
 | Tool | What it does |
 |---|---|
-| `get_status` | Your account and every game's checklist, with the link that fixes each missing piece. Start here. |
+| `get_status` | Your account and every game's checklist, with the link that fixes each missing piece. |
 | `check_game` | A free check-up of any Roblox game: its numbers, its page against this year's top new games, its earnings estimate and its 3 closest rivals. |
 | `get_game` | One game in depth: its Roblox page, recordings, clips, thumbnails, icons and page videos. |
 | `get_numbers` | Your game's Roblox analytics against the period before: players a day, play from Home, players back the next day, playtime, Robux per player. |
@@ -106,6 +107,11 @@ Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and te
 | `remove_post` | Takes a planned post off the timeline. |
 | `set_auto_posting` | Turns on or off Snip filling your posting timeline with new clips. |
 | `set_autopilot` | Snip makes, checks and schedules clips by itself within a monthly budget you agree to. |
+
+## Prompts and skill
+
+- **Prompts**, in AI apps that show a server's prompts: "Check my Roblox game" (a free check-up from its link) and "Launch my Roblox game" (its launch, step by step).
+- **Skill:** `launch-and-market-roblox-game`, the launch checklist with the ClipClip tool for each step, for AI apps that read MCP skills.
 
 ## Safety
 
