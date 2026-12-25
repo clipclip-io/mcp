@@ -2,7 +2,7 @@
 
 # ClipClip MCP
 
-Market your Roblox game from Claude, ChatGPT, Cursor, VS Code or Codex: your game's numbers and what to fix, your Roblox ads, and clips, thumbnails, icons and a page video made from your real gameplay.
+Choose, launch and grow a Roblox game from Claude, ChatGPT, Cursor, VS Code or Codex: ideas for a game to make, a free check-up of any game, your numbers and Roblox ads, and clips, thumbnails, icons and a page video made from your real gameplay.
 
 - **Address:** `https://mcp.clipclip.io` (remote, Streamable HTTP)
 - **For Claude's directory:** `https://mcp.clipclip.io/claude`, the same account and log-in, with every tool below except `make_thumbnails`, `make_icons` and `change_made` (thumbnails and icons are made in ClipClip's app; `show_made` still shows them in the chat).
@@ -53,9 +53,10 @@ VS Code's `.vscode/mcp.json`:
 
 ## What you can ask
 
+- "Huss Valley was made with AI. What Roblox game could we make this weekend?" (no game needed)
 - "Check my Roblox game: roblox.com/games/…" (then add it to ClipClip from the chat)
 - "How's my Roblox game doing, and what should I fix first?"
-- "How much does this Roblox game earn a month?" (any game's link)
+- "How much does this Roblox game earn a month?" (any game's link or name)
 - "How are my ads doing?", "Pause my ads.", "Turn them back on at $100 a month."
 - "Make 3 TikToks from my last recording."
 - "Show me the thumbnails Snip made for my game."
@@ -64,17 +65,18 @@ VS Code's `.vscode/mcp.json`:
 
 Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and tests your Roblox ads within the monthly limit you set.
 
-## Tools (27)
+## Tools (28)
 
 **Read** (free, nothing changes):
 
 | Tool | What it does |
 |---|---|
 | `get_status` | Your account and every game's checklist, with the link that fixes each missing piece. |
-| `check_game` | A free check-up of any Roblox game: its numbers, its page against this year's top new games, its earnings estimate and its 3 closest rivals. |
+| `get_trending_games` | Ideas for a game to make: what's rising on Roblox's own public charts today, by genre, with each game's players and estimated earnings. No game needed. |
+| `check_game` | A free check-up of any Roblox game, from its link or its name: its numbers, its page against this year's top new games, its earnings estimate and its 3 closest rivals. |
 | `get_game` | One game in depth: its Roblox page, recordings, clips, thumbnails, icons and page videos. |
 | `get_numbers` | Your game's Roblox analytics against the period before: players a day, play from Home, players back the next day, playtime, Robux per player. |
-| `estimate_revenue` | What any Roblox game earns a month, estimated from Roblox's public numbers. |
+| `estimate_revenue` | What any Roblox game (its link or its name) earns a month, estimated from Roblox's public numbers. |
 | `find_guides` | ClipClip's free guides for Roblox developers, closest to your question first. |
 | `get_price` | What a make would cost in credits, before anything is spent. |
 | `get_job` | Where a make is: waiting, Snip's step now, failed (credits back) or ready. |
@@ -108,10 +110,12 @@ Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and te
 | `set_auto_posting` | Turns on or off Snip filling your posting timeline with new clips. |
 | `set_autopilot` | Snip makes, checks and schedules clips by itself within a monthly budget you agree to. |
 
-## Prompts and skill
+## Prompts and skills
 
 - **Prompts**, in AI apps that show a server's prompts: "Check my Roblox game" (a free check-up from its link) and "Launch my Roblox game" (its launch, step by step).
-- **Skill:** `launch-and-market-roblox-game`, the launch checklist with the ClipClip tool for each step, for AI apps that read MCP skills.
+- **Skills**, for AI apps that read MCP skills:
+  - `make-a-roblox-game`: choose a game, plan it on one page, build it with your AI app through Roblox Studio's own MCP server, and put a first version on Roblox. ClipClip doesn't build the game.
+  - `launch-and-market-roblox-game`: the launch checklist, with the ClipClip tool for each step.
 
 ## Safety
 
