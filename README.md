@@ -73,7 +73,7 @@ Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and te
 |---|---|
 | `get_status` | Your account and every game's checklist, with the link that fixes each missing piece. |
 | `get_trending_games` | Ideas for a game to make: what's rising on Roblox's own public charts today, by genre, with each game's players and estimated earnings. No game needed. |
-| `check_game` | A free check-up of any Roblox game, from its link or its name: its numbers, its page against this year's top new games, its earnings estimate and its 3 closest rivals. |
+| `check_game` | A free check-up of any Roblox game, from its link or its name: its numbers, its page against 2026's top new games, its earnings estimate and its 3 closest rivals. |
 | `get_game` | One game in depth: its Roblox page, recordings, clips, thumbnails, icons and page videos. |
 | `get_numbers` | Your game's Roblox analytics against the period before: players a day, play from Home, players back the next day, playtime, Robux per player. |
 | `estimate_revenue` | What any Roblox game (its link or its name) earns a month, estimated from Roblox's public numbers. |
