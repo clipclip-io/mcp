@@ -18,7 +18,7 @@ ClipClip hosts the server; this repository holds its documentation.
 | App | How |
 |---|---|
 | **Claude** (web, desktop, phone) | [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=ClipClip&connectorUrl=https%3A%2F%2Fmcp.clipclip.io), press Continue, then Confirm and add. |
-| **ChatGPT** (web, paid plans) | On chatgpt.com, open Settings, then Plugins. Add a custom plugin named ClipClip with `https://mcp.clipclip.io` as its address. It then works in ChatGPT on your phone too. |
+| **ChatGPT** (web, Business and Enterprise plans) | On chatgpt.com/plugins, press +, then Add custom MCP server. Name it ClipClip, paste `https://mcp.clipclip.io` as its URL, tick the box and press Create as a plugin. |
 | **Claude Code** | `claude mcp add --transport http clipclip https://mcp.clipclip.io`, then type `/mcp`, pick clipclip and log in. |
 | **Cursor** (Grok Build) | In Settings, MCP, add `https://mcp.clipclip.io`, then press Login beside clipclip. |
 | **VS Code** (with Copilot) | Add the server below to `.vscode/mcp.json`, then allow it to log in when VS Code asks. |
@@ -81,7 +81,7 @@ Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and te
 | `get_price` | What a make would cost in credits, before anything is spent. |
 | `get_job` | Where a make is: waiting, Snip's step now, failed (credits back) or ready. |
 | `show_made` | Shows what Snip made in a window in the chat (Claude, ChatGPT, VS Code), to watch, download and post. |
-| `get_ads` | Your Roblox ads run by Snip: on or paused, the monthly limit, this month's spend and new players, the thumbnail test. |
+| `get_ads` | Your Roblox ads run by Snip: on or paused, the monthly limit, this month's spend and new players, the thumbnail test (each thumbnail's CTR, and which one is winning). |
 | `get_posting` | Your clips' posts: what's planned, what went out (with views) and what failed. |
 
 **Make** (credits, only after your yes to the price):
@@ -105,7 +105,7 @@ Snip is the AI inside ClipClip: it makes the clips and pictures, and runs and te
 | `put_icon_on_roblox` | Sets an icon you approved as your game's icon on Roblox. |
 | `run_ads` | Turns your Roblox ads back on, or changes their monthly limit, after your yes to the exact amount. Roblox charges you directly, and an email confirms it. |
 | `pause_ads` | Pauses your Roblox ads at once. No yes needed: it only stops spending. |
-| `post_clip` | Plans a clip on YouTube Shorts, or posts it now. TikTok and Instagram Reels are waiting on their approval. |
+| `post_clip` | Plans a clip on YouTube Shorts or Instagram Reels, or posts it now. TikTok is waiting on its approval. |
 | `remove_post` | Takes a planned post off the timeline. |
 | `set_auto_posting` | Turns on or off Snip filling your posting timeline with new clips. |
 | `set_autopilot` | Snip makes, checks and schedules clips by itself within a monthly budget you agree to. |
